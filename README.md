@@ -8,7 +8,7 @@
   
   <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExcjM4ZzR5aWh6dnk0ajhnb3M4bmo3aXhvYnN3MDhqOHA1c2Nyd29hcCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RbDKaczqWovIugyJmW/giphy.gif" alt="coding-gif" width="300" />
 
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExOGtpNzdidXhnbTlkYzNsOWdiZ212OGc3amZhZ3l6MHBkbmU5djcyMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l0HlN5WuWRBciFOJW/giphy.gif" alt="cyber-gif" width="300" />
+  
 
 </div>
 
