@@ -1,65 +1,138 @@
-<!-- README.md -->
+<!-- ═══════════════ HEADER ═══════════════ -->
+<div align="center">
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=1000&center=true&width=435&lines=Hey+there+%F0%9F%91%8B;I'm+Shahir+Nizam!;Developer+%7C+Tech+Explorer+%7C+Lifelong+Learner" alt="Typing SVG" />
-<div align="center" style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
-  
-  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdm56dzZ2YTcwNmVuYnh3eGpwNDltYnlpNnFlM29vcXNwOTc3MXZpdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xTiTnx37nc3vjsdeLK/giphy.gif" alt="dragon-gif" width="300" />
-  
-  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExcjM4ZzR5aWh6dnk0ajhnb3M4bmo3aXhvYnN3MDhqOHA1c2Nyd29hcCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RbDKaczqWovIugyJmW/giphy.gif" alt="coding-gif" width="300" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Your%20Name&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20Lifelong%20Learner&descSize=18&descAlignY=58" alt="header" />
 
-  
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=620&lines=Hi+there!+%F0%9F%91%8B+I'm+Your+Name;Full-Stack+Developer;I+turn+coffee+into+code+%E2%98%95;Open+source+enthusiast" alt="Typing SVG" />
+</a>
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=USERNAME&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/USERNAME?style=for-the-badge&logo=github&color=0d1117&labelColor=161b22)
+![Stars](https://img.shields.io/github/stars/USERNAME?style=for-the-badge&logo=github&color=0d1117&labelColor=161b22)
 
 </div>
 
 ---
 
-### 🧠 About Me
+## 👨‍💻 About Me
 
+```js
+const me = {
+  name: "Your Name",
+  location: "Kerala, India 🇮🇳",
+  role: "Full-Stack Developer",
+  currentlyLearning: ["Rust", "System Design", "AI/ML"],
+  currentlyBuilding: "Something awesome 🚀",
+  funFact: "I debug with print statements and I'm not ashamed.",
+};
+```
 
-
-🚀 Passionate about <strong>front-end development</strong> and building interactive user experiences.  
-
-🎓 Experienced in:<br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40px"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40px"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40px"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40px"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40px"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40px"/><br><br>
-
-😎 Passionate about learning:<br>
-<img src="https://logo-marque.com/wp-content/uploads/2021/11/Unity-Logo.jpg" width="50px" height="40px"/>
-<img src="https://www.news.uliege.be/upload/docs/image/jpeg/2017-10/tensorflow_2017-10-24_09-30-15_898-ok.jpg.associated/th-1024x0-tensorflow_2017-10-24_09-30-15_898-ok.jpg.jpg" width="50px" height="40px"/>
-<img src="https://miro.medium.com/v2/resize:fit:800/1*csEMmQ-po3jOFGMFAtwKrg.png" width="50px"/>
-<img src="https://logowik.com/content/uploads/images/blender-icon8083.logowik.com.webp" width="50px"/>
-
-
-
-
-
-
-
-
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shahir272&show_icons=true&theme=radical" alt="GitHub stats">
-  <br>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Shahir272&theme=radical" alt="GitHub streak" />
-</p>
+- 🔭 Working on **Project Name**
+- 🌱 Learning **Rust & Cloud Architecture**
+- 🤝 Open to collaborating on **open-source projects**
+- 💬 Ask me about **JavaScript, Python, Web Dev**
+- ⚡ Fun fact: **I love clean UI and clean code**
 
 ---
 
-### 🧩 Let's Connect!
+## 🛠️ Tech Stack
 
-<p align="center">
-  <a href="mailto:shahirnizam123@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/shahir-n-229371286/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=js,ts,python,react,nextjs,nodejs,express,html,css,tailwind&theme=dark" /><br/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,mongodb,postgres,firebase,figma,vscode,aws&theme=dark" />
+
+</div>
 
 ---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&rank_icon=github&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=USERNAME&theme=tokyonight&hide_border=true&background=0d1117" />
+
+</div>
+
+---
+
+## 🏆 Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=USERNAME&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" />
+
+</div>
+
+---
+
+## 📌 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🚀 Project One</h3>
+      <p>Short description of what it does and why it's cool.</p>
+      <p><img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white"/></p>
+      <a href="https://github.com/USERNAME/project-one">View Repo →</a>
+    </td>
+    <td width="50%">
+      <h3>🤖 Project Two</h3>
+      <p>Short description of what it does and why it's cool.</p>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/></p>
+      <a href="https://github.com/USERNAME/project-two">View Repo →</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🔥 Pinned Repos
+
+<div align="center">
+
+<a href="https://github.com/USERNAME/repo-one">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=USERNAME&repo=repo-one&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+</a>
+<a href="https://github.com/USERNAME/repo-two">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=USERNAME&repo=repo-two&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+</a>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://twitter.com/your-handle"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
+<a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<br/><br/>
+
+<i>"Make it work, make it right, make it fast."</i> — Kent Beck
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&reversal=true" alt="footer" />
+
+</div>
