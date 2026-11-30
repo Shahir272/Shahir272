@@ -9,9 +9,9 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=USERNAME&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/USERNAME?style=for-the-badge&logo=github&color=0d1117&labelColor=161b22)
-![Stars](https://img.shields.io/github/stars/USERNAME?style=for-the-badge&logo=github&color=0d1117&labelColor=161b22)
+![Profile Views](https://komarev.com/ghpvc/?username=Shahir272&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/Shahir272?style=for-the-badge&logo=github&color=0d1117&labelColor=161b22)
+![Stars](https://img.shields.io/github/stars/Shahir272?style=for-the-badge&logo=github&color=0d1117&labelColor=161b22)
 
 </div>
 
@@ -22,6 +22,7 @@
 ```js
 const me = {
   name: "Shahir N",
+  github: "Shahir272",
   location: "Your City, Country",
   role: "Full-Stack Developer",
   currentlyLearning: ["Rust", "System Design", "AI/ML"],
@@ -53,12 +54,12 @@ const me = {
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&rank_icon=github&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Shahir272&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&rank_icon=github&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shahir272&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=USERNAME&theme=tokyonight&hide_border=true&background=0d1117" />
+<img src="https://streak-stats.demolab.com?user=Shahir272&theme=tokyonight&hide_border=true&background=0d1117" />
 
 </div>
 
@@ -68,7 +69,7 @@ const me = {
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" />
+<img src="https://github-profile-trophy.vercel.app/?username=Shahir272&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" />
 
 </div>
 
@@ -78,7 +79,7 @@ const me = {
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=USERNAME&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shahir272&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" />
 
 </div>
 
@@ -92,13 +93,13 @@ const me = {
       <h3>🚀 Project One</h3>
       <p>Short description of what it does and why it's cool.</p>
       <p><img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white"/></p>
-      <a href="https://github.com/USERNAME/project-one">View Repo →</a>
+      <a href="https://github.com/Shahir272/project-one">View Repo →</a>
     </td>
     <td width="50%">
       <h3>🤖 Project Two</h3>
       <p>Short description of what it does and why it's cool.</p>
       <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/></p>
-      <a href="https://github.com/USERNAME/project-two">View Repo →</a>
+      <a href="https://github.com/Shahir272/project-two">View Repo →</a>
     </td>
   </tr>
 </table>
@@ -109,11 +110,11 @@ const me = {
 
 <div align="center">
 
-<a href="https://github.com/USERNAME/repo-one">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=USERNAME&repo=repo-one&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+<a href="https://github.com/Shahir272/repo-one">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shahir272&repo=repo-one&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 </a>
-<a href="https://github.com/USERNAME/repo-two">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=USERNAME&repo=repo-two&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+<a href="https://github.com/Shahir272/repo-two">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shahir272&repo=repo-two&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 </a>
 
 </div>
