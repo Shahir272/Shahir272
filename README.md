@@ -43,8 +43,8 @@ const me = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,react,nextjs,nodejs,express,html,css,tailwind&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,mongodb,postgres,firebase,figma,vscode,aws&theme=dark" />
+<img src="https://skillicons.dev/icons?i=js,python,c,react,nodejs,html,css,vite,tailwind&theme=dark" /><br/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,mongodb,supabase,postgres,firebase,vscode&theme=dark" />
 
 </div>
 
