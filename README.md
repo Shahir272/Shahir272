@@ -1,10 +1,10 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Your%20Name&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20Lifelong%20Learner&descSize=18&descAlignY=58" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Shahir%20N&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20Lifelong%20Learner&descSize=18&descAlignY=58" alt="header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=620&lines=Hi+there!+%F0%9F%91%8B+I'm+Your+Name;Full-Stack+Developer;I+turn+coffee+into+code+%E2%98%95;Open+source+enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=620&lines=Hi+there!+%F0%9F%91%8B+I'm+Shahir+N;Full-Stack+Developer;I+turn+coffee+into+code+%E2%98%95;Open+source+enthusiast" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -21,8 +21,8 @@
 
 ```js
 const me = {
-  name: "Your Name",
-  location: "Kerala, India 🇮🇳",
+  name: "Shahir N",
+  location: "Your City, Country",
   role: "Full-Stack Developer",
   currentlyLearning: ["Rust", "System Design", "AI/ML"],
   currentlyBuilding: "Something awesome 🚀",
