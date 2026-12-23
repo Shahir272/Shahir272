@@ -91,7 +91,7 @@ const me = {
   <tr>
     <td width="50%">
       <h3>🚀 Project One</h3>
-      <p>Short description of what it does and why it's cool.</p>
+      <p>Short description of what it does and why it's cool</p>
       <p><img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white"/></p>
       <a href="https://github.com/Shahir272/project-one">View Repo →</a>
     </td>
