@@ -23,7 +23,7 @@
 const me = {
   name: "Shahir N",
   github: "Shahir272",
-  location: "Your City, Country",
+  location: "Kollam, Kerala",
   role: "Full-Stack Developer",
   currentlyLearning: ["Rust", "System Design", "AI/ML"],
   currentlyBuilding: "Something awesome 🚀",
